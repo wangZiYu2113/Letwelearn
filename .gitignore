@@ -1,0 +1,62 @@
+# ====================
+# Global
+# ====================
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+
+# ====================
+# Backend (Django/Python)
+# ====================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Django stuff
+backend/*.sqlite3
+backend/db.sqlite3
+backend/media/
+backend/static/
+backend/.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# ====================
+# Frontend (Vue/Node)
+# ====================
+# Logs
+logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+frontend/node_modules/
+node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+dist/
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?
